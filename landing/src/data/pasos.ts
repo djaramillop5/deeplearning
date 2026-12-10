@@ -43,7 +43,7 @@ export const pasos: Paso[] = [
     cifra: { valor: 'techo × k', texto: 'energía de cada hora' },
   },
   {
-    n: 5, ceja: 'La red base', titulo: 'Una LSTM con física, entrenada con 239 plantas que no son de Solé',
+    n: 5, ceja: 'La red base', titulo: 'Una LSTM con física, entrenada con 239 plantas de todo el país',
     habia: 'El modelo del proyecto principal, entrenado solo con las 29 minigranjas: 15,7 % de error, pero conociendo cada planta.',
     hicimos: 'Una LSTM, una red que lee secuencias: mira las últimas 48 horas de la planta y escribe k para las 24 siguientes. Da P10, P50 y P90, que nunca se cruzan.',
     obtuvimos: '15,7 % en minigranjas que nunca vio: igual que el modelo que sí las conocía. La misma red sin física da 16,8 %.',
@@ -77,7 +77,7 @@ export const pasos: Paso[] = [
   {
     n: 9, ceja: 'Evaluar sin trampa', titulo: 'Fechas futuras y plantas que el modelo nunca vio',
     habia: 'Un error medido con fechas o plantas que el modelo ya vio se ve mejor de lo que es.',
-    hicimos: 'Aprender con 2024 a junio de 2026; ajustar con julio y agosto; probar del 1 de septiembre al 8 de noviembre de 2026. Las 29 minigranjas quedan fuera del aprendizaje.',
+    hicimos: 'Aprender con 2024 a junio de 2026; ajustar con julio y agosto; probar del 1 de septiembre al 8 de noviembre de 2026. Las minigranjas con diseño PVsyst quedan fuera del aprendizaje.',
     obtuvimos: 'Un error que es el que tendría una planta nueva en operación. Día siguiente: a medianoche, las 24 horas. Dentro del día: cada hora de 6 a 15, las siguientes 1 a 6 horas.',
     nota: 'En una planta de 1 MW, 13,8 % son unos 138 kWh por hora de sol.',
     cifra: { valor: '29', texto: 'minigranjas nunca vistas' },

@@ -1,6 +1,6 @@
 import generado from './generado.json'
 
-export interface FilaEscalera { modelo: string; dia: number; intradia: number | null }
+export interface FilaEscalera { modelo: string; dia: number | null; intradia: number | null }
 export interface FilaEscala { clave: string; escala: string; convencion: string; valor: number }
 export interface FilaControl { clave: string; texto: string; con: number; sin: number; etiquetaCon: string; etiquetaSin: string }
 export interface FilaRegion { region: string; plantas: number; modelo: number; clim: number; cobertura: number }

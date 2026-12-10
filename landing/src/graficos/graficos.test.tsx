@@ -36,6 +36,18 @@ describe('escalera', () => {
   })
 })
 
+describe('escalera con datos incompletos', () => {
+  it('omite la barra sin valor y no muestra NaN', () => {
+    const filas = [
+      { modelo: 'Modelo final', dia: 13.8, intradia: null },
+      { modelo: 'Persistencia', dia: Number.NaN, intradia: 21.4 },
+    ]
+    const { container } = render(<Escalera filas={filas} />)
+    expect(container.textContent).not.toContain('NaN')
+    expect(screen.getByRole('table', { name: /escalera/i })).toHaveTextContent('—')
+  })
+})
+
 describe('mensual', () => {
   it('muestra «—» y no NaN cuando no hay valor de portafolio', () => {
     render(<Mensual />)

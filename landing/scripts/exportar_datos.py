@@ -211,6 +211,19 @@ def terminos_prohibidos(m):
     return sorted(n for n in nombres if not n.isdigit() and len(n) >= 4)
 
 
+def sin_nan(x):
+    """NaN e infinitos pasan a null: el JSON debe ser válido y la página trata null como «—»."""
+    if isinstance(x, dict):
+        return {k: sin_nan(v) for k, v in x.items()}
+    if isinstance(x, list):
+        return [sin_nan(v) for v in x]
+    if isinstance(x, (float, np.floating)):
+        return float(x) if np.isfinite(x) else None
+    if isinstance(x, np.integer):
+        return int(x)
+    return x
+
+
 def main():
     s = pd.read_csv(R / "metricas_sole.csv")
     m = pd.read_csv(R / "metricas_por_planta_final.csv")
@@ -234,10 +247,11 @@ def main():
         "horizonte": horizonte(ds),
         "semana": semana(ds),
     }
-    SALIDA.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
+    SALIDA.write_text(json.dumps(sin_nan(datos), ensure_ascii=False, indent=1, allow_nan=False), encoding="utf-8")
     IMG.mkdir(parents=True, exist_ok=True)
-    shutil.copy(XM / "figuras" / "x06_mapa_calidad.png", IMG / "mapa_calidad.png")
-    shutil.copy(XM / "figuras" / "x07_mapa_pronostico.png", IMG / "mapa_dia.png")
+    # Mapas de la versión pública: generados con MAPA_ANONIMO=1 MAPA_SALIDA=<xm>/figuras_publicas python mapa_xm.py
+    shutil.copy(XM / "figuras_publicas" / "x06_mapa_calidad.png", IMG / "mapa_calidad.png")
+    shutil.copy(XM / "figuras_publicas" / "x07_mapa_pronostico.png", IMG / "mapa_dia.png")
     ANON.parent.mkdir(exist_ok=True)
     ANON.write_text("\n".join(terminos_prohibidos(m)) + "\n", encoding="utf-8")
     print("escrito", SALIDA, "y", ANON)

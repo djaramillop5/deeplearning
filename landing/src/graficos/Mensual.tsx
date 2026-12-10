@@ -30,7 +30,7 @@ export function Mensual() {
       </p>
       <div className="grafico-lienzo">
         <ResponsiveContainer width="100%" height="100%">
-          <BarChart data={filas} margin={{ top: 24, right: 8, bottom: 8, left: 0 }} barGap={2} barCategoryGap="22%">
+          <BarChart data={filas} margin={{ top: 24, right: 8, bottom: 8, left: angosto ? 28 : 0 }} barGap={2} barCategoryGap="22%">
             <CartesianGrid vertical={false} stroke={COLOR.rejilla} />
             <XAxis dataKey="nombre" tick={{ ...ejeTexto, fontSize: 12 }} interval={0} axisLine={{ stroke: COLOR.rejilla }} tickLine={false}
               angle={angosto ? -40 : 0} textAnchor={angosto ? 'end' : 'middle'} height={angosto ? 90 : 30} />

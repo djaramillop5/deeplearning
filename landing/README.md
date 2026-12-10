@@ -11,6 +11,8 @@ La página es estática: todas las cifras están en `src/data/generado.json` y n
 
 ## Correr en local
 
+Requiere Node 22.18 o más reciente (la revisión de anonimato importa un archivo `.ts` directamente).
+
 ```bash
 npm install
 npm run dev        # servidor de desarrollo
@@ -26,9 +28,13 @@ Si la página vive en una subcarpeta del repositorio, poner esa carpeta como **R
 
 ## Datos
 
-`src/data/generado.json` y las imágenes de `public/img/` salen de los resultados del proyecto con:
+`src/data/generado.json` y las imágenes de `public/img/` salen de los resultados del proyecto (no incluidos
+aquí). Hace falta Python con `pandas`, `numpy`, `pyarrow`, `matplotlib` y `pytest`.
 
 ```bash
+# 1. Mapas en versión pública (minigranjas de Solé redondeadas a 0,1°), desde Proyecto_Final/xm:
+MAPA_ANONIMO=1 MAPA_SALIDA=figuras_publicas python -X utf8 mapa_xm.py
+# 2. Cifras e imágenes de la página, desde esta carpeta:
 python -X utf8 scripts/exportar_datos.py        # lee ../../Proyecto_Final/xm (o la ruta en PROYECTO_XM)
 python -X utf8 -m pytest scripts/test_exportar.py
 ```
@@ -40,7 +46,8 @@ Los resultados crudos no están en este repositorio; solo los agregados que usa 
 Las minigranjas de Solé aparecen siempre como «minigranja Solé», sin nombre, código ni coordenada exacta
 (los mapas las redondean a 0,1°). `npm run check` revisa todo el repositorio y el build contra una lista
 local de nombres y códigos reales que vive **fuera** del repositorio (`../../anonimato/terminos_prohibidos.txt`)
-y falla si encuentra alguno.
+y falla si encuentra alguno. Si esa lista no existe (por ejemplo, en un clon nuevo), la revisión lo avisa y
+tanto ella como la prueba de la página solo verifican los términos fijos.
 
 ## Estructura
 

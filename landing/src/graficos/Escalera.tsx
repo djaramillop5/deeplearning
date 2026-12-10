@@ -9,8 +9,8 @@ function color(modelo: string) {
   return COLOR.referencia
 }
 
-function Panel({ titulo, clave }: { titulo: string; clave: 'dia' | 'intradia' }) {
-  const filas = datos.escalera.filter((f) => f[clave] !== null)
+function Panel({ titulo, clave, todas }: { titulo: string; clave: 'dia' | 'intradia'; todas: FilaEscalera[] }) {
+  const filas = todas.filter((f) => Number.isFinite(f[clave]))
   return (
     <div>
       <p className="etiqueta">{titulo}</p>
@@ -33,7 +33,7 @@ function Panel({ titulo, clave }: { titulo: string; clave: 'dia' | 'intradia' })
 }
 
 /** Cada pieza baja el error: de la persistencia al modelo final, en las 29 minigranjas nunca vistas. */
-export function Escalera() {
+export function Escalera({ filas = datos.escalera }: { filas?: FilaEscalera[] }) {
   return (
     <div className="grafico">
       <h3>Cada pieza baja el error</h3>
@@ -43,8 +43,8 @@ export function Escalera() {
         <span style={{ color: '#9a6b00', fontWeight: 600 }}>ámbar</span> el modelo anterior, que sí conocía cada planta.
       </p>
       <div className="rejilla dos">
-        <Panel titulo="Día siguiente" clave="dia" />
-        <Panel titulo="Próximas 1 a 6 horas" clave="intradia" />
+        <Panel titulo="Día siguiente" clave="dia" todas={filas} />
+        <Panel titulo="Próximas 1 a 6 horas" clave="intradia" todas={filas} />
       </div>
       <details className="numeros">
         <summary>Ver los números</summary>
@@ -52,7 +52,7 @@ export function Escalera() {
           <table aria-label="Escalera de mejoras">
             <thead><tr><th>Modelo</th><th className="num">Día siguiente</th><th className="num">1 a 6 horas</th></tr></thead>
             <tbody>
-              {datos.escalera.map((f) => (
+              {filas.map((f) => (
                 <tr key={f.modelo} className={f.modelo === 'Modelo final' ? 'destacada' : undefined}>
                   <td>{f.modelo}</td><td className="num">{pct(f.dia)}</td><td className="num">{pct(f.intradia)}</td>
                 </tr>

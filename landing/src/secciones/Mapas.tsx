@@ -10,7 +10,7 @@ export function Mapas() {
       id="mapas"
       tono="claro2"
       ceja="Resultados · Mapas"
-      titulo="El Caribe es lo más difícil; la región Andina y el Valle, lo más fácil"
+      titulo="El Caribe y la Orinoquía, lo más difícil; la región Andina, lo más fácil"
       intro="Coordenadas públicas de XM (PARATEC). Las minigranjas de Solé van marcadas con un círculo negro y su ubicación está redondeada a 0,1°. Haz clic en un mapa para ampliarlo."
     >
       <figure className="mapa">

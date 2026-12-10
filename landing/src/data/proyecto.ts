@@ -46,7 +46,7 @@ export const controlesEvaluacion: { riesgo: string; control: string }[] = [
   { riesgo: 'Ver el futuro en el techo', control: 'El techo se ajusta solo con datos de aprendizaje; en las minigranjas, solo con el diseño.' },
   { riesgo: 'Ver el clima que realmente hizo', control: 'Solo se usa el pronóstico emitido la víspera.' },
   { riesgo: 'Ver nubes posteriores a la emisión', control: 'Satélite y vecinas, solo hasta la hora en que se emite el pronóstico.' },
-  { riesgo: 'Conocer las plantas de prueba', control: 'Las 29 minigranjas de Solé no se usan para aprender.' },
+  { riesgo: 'Conocer las plantas de prueba', control: 'Las 32 minigranjas de Solé con diseño PVsyst no se usan para aprender.' },
   { riesgo: 'Ajustar mirando la prueba', control: 'Las decisiones se toman con julio y agosto, nunca con la prueba.' },
   { riesgo: 'Comparar en horas distintas', control: 'Todos los modelos se evalúan exactamente en las mismas horas.' },
 ]

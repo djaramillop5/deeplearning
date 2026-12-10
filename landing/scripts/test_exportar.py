@@ -98,6 +98,11 @@ def test_horizonte(d):
     assert all(p["final"] <= p["clima"] for p in h)
 
 
+def test_json_valido_sin_nan():
+    texto = JSON.read_text(encoding="utf-8")
+    json.loads(texto, parse_constant=lambda c: (_ for _ in ()).throw(ValueError(c)))
+
+
 def test_sin_identificadores(d):
     texto = JSON.read_text(encoding="utf-8")
     assert "GAIA" not in texto

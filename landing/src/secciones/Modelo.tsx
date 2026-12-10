@@ -80,14 +80,14 @@ export function Evaluacion() {
       ceja="Paso 9 · Evaluar sin trampa"
       titulo="Seis controles para que el error medido sea el real"
     >
-      <div className="linea-tiempo" aria-label="Partición temporal">
+      <div className="linea-tiempo">
         <div className="lt-aprender"><strong>Aprender</strong> 2024 a junio de 2026 · 239 plantas</div>
         <div className="lt-ajustar"><strong>Ajustar</strong> jul–ago</div>
         <div className="lt-probar"><strong>Probar</strong> 1 sep – 8 nov 2026</div>
       </div>
-      <p className="nota">Las barras no están a escala. Las 29 minigranjas de Solé quedan fuera del aprendizaje.</p>
+      <p className="nota">Las barras no están a escala. Las 32 minigranjas de Solé con diseño PVsyst quedan fuera del aprendizaje.</p>
       <div className="tabla-caja">
-        <table>
+        <table aria-label="Controles de la evaluación">
           <thead><tr><th>Riesgo</th><th>Control</th></tr></thead>
           <tbody>
             {controlesEvaluacion.map((c) => (
