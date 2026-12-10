@@ -1,0 +1,9 @@
+node_modules
+dist
+.vercel
+*.parquet
+*.csv
+*.log
+*.tsbuildinfo
+.pytest_cache
+__pycache__
