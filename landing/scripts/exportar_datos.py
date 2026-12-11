@@ -37,7 +37,7 @@ DIA_MAPA = {"fecha": "2026-09-26", "dentro": 215, "total": 235}
 ESCALERA = [
     ("xm_sin_sole", "persistencia", "Persistencia"),
     ("xm_sin_sole", "climatologia", "Climatología"),
-    ("principal_temporal", "fisica_estructura", "Modelo anterior"),
+    ("principal_temporal", "fisica_estructura", "Referencia: entrenada con cada planta"),
     ("xm_sin_sole", "fisica_estructura_e80", "Historia + física"),
     ("xm_sin_sole", "clima_estructura_e80", "+ clima"),
     ("xm_sin_sole", "sat_estructura_e80", "+ satélite"),

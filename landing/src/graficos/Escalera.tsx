@@ -5,7 +5,7 @@ import { COLOR, TooltipPct, ejeTexto } from './Tooltip'
 
 function color(modelo: string) {
   if (modelo === 'Modelo final') return COLOR.final
-  if (modelo === 'Modelo anterior') return COLOR.principal
+  if (modelo === 'Referencia: entrenada con cada planta') return COLOR.principal
   return COLOR.referencia
 }
 
@@ -40,7 +40,7 @@ export function Escalera({ filas = datos.escalera }: { filas?: FilaEscalera[] })
       <p className="que-mirar">
         Error medio por hora de sol, en % de la potencia AC, en las 29 minigranjas que el modelo nunca vio. Más bajo es
         mejor. En <span style={{ color: COLOR.final, fontWeight: 600 }}>azul</span> el modelo final; en{' '}
-        <span style={{ color: '#9a6b00', fontWeight: 600 }}>ámbar</span> el modelo anterior, que sí conocía cada planta.
+        <span style={{ color: '#9a6b00', fontWeight: 600 }}>ámbar</span> el modelo de referencia, entrenado con la historia de cada planta.
       </p>
       <div className="rejilla dos">
         <Panel titulo="Día siguiente" clave="dia" todas={filas} />

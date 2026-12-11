@@ -21,14 +21,14 @@ export const pasos: Paso[] = [
   },
   {
     n: 2, ceja: 'Corregir errores', titulo: 'Tres problemas que encontramos y cómo los resolvimos',
-    habia: 'Un trabajo previo calibraba cada planta con toda su historia, incluidas las fechas de prueba: como estudiar con el examen resuelto. Además, una minigranja figuraba en XM con 50 MW, y dos de estructura fija se trataban como si tuvieran seguidor.',
+    habia: 'Si cada planta se calibra con toda su historia, incluidas las fechas de prueba, el error se ve mejor de lo que es: como estudiar con el examen resuelto. Además, una minigranja figuraba en XM con 50 MW, y dos de estructura fija se trataban como si tuvieran seguidor.',
     hicimos: 'Calibrar solo con datos anteriores a la prueba (en las minigranjas, solo con el diseño). Usar la potencia del diseño PVsyst para la minigranja mal registrada. Calcular como fijas, inclinadas 8,9°, las dos que no tienen seguidor.',
     obtuvimos: 'Errores que miden lo que pasaría de verdad, sin ventaja escondida, y techos que ya no exageran la mañana ni la tarde.',
     cifra: { valor: '3', texto: 'errores corregidos' },
   },
   {
     n: 3, ceja: 'Reunir más datos', titulo: '271 plantas de todo el país y el diseño real de 32 minigranjas',
-    habia: '168 plantas de XM en el trabajo de Cristian. De las minigranjas solo teníamos su historia de generación, no su diseño.',
+    habia: 'Un solo modelo para todo el país necesita muchas plantas para aprender. Y de las minigranjas solo teníamos su historia de generación, no su diseño.',
     hicimos: 'Descargamos la generación horaria de las 271 plantas solares de XM, de 2024 a 2026, con su ubicación y potencia. De 32 informes PVsyst sacamos la potencia, si tiene seguidor o es fija y la energía esperada.',
     obtuvimos: '4,6 millones de horas para entrenar, y el diseño de 32 minigranjas para pronosticarlas como si fueran nuevas, sin usar su historia.',
     nota: 'De PVsyst usamos E_Grid (la energía que llega a la red, la que mide XM) de la simulación del año 1.',
@@ -44,9 +44,9 @@ export const pasos: Paso[] = [
   },
   {
     n: 5, ceja: 'La red base', titulo: 'Una LSTM con física, entrenada con 239 plantas de todo el país',
-    habia: 'El modelo anterior, entrenado solo con las 29 minigranjas: 15,7 % de error, pero conociendo cada planta.',
+    habia: 'Un modelo de referencia entrenado con la historia de las 29 minigranjas llega a 15,7 % de error, pero porque conoce cada planta.',
     hicimos: 'Una LSTM, una red que lee secuencias: mira las últimas 48 horas de la planta y escribe k para las 24 siguientes. Da P10, P50 y P90, que nunca se cruzan.',
-    obtuvimos: '15,7 % en minigranjas que nunca vio: igual que el modelo que sí las conocía. La misma red sin física da 16,8 %.',
+    obtuvimos: '15,7 % en minigranjas que nunca vio: igual que el modelo de referencia, que sí las conocía. La misma red sin física da 16,8 %.',
     nota: 'El rango se aprende con la pérdida pinball, que castiga distinto quedarse corto que pasarse.',
     cifra: { valor: '15,7 %', texto: 'sin conocer la planta' },
   },

@@ -24,7 +24,7 @@ export const glosario: { termino: string; def: string }[] = [
 ]
 
 export const conclusiones: { titulo: string; texto: string }[] = [
-  { titulo: 'Un modelo para todas las plantas', texto: 'Pronostica las minigranjas nunca vistas mejor que un modelo que ya las conocía: 13,8 % frente a 15,7 %. Agregar los datos de Solé al entrenamiento no lo mejora.' },
+  { titulo: 'Un modelo para todas las plantas', texto: 'Pronostica las minigranjas nunca vistas mejor que un modelo de referencia entrenado con ellas: 13,8 % frente a 15,7 %. Agregar los datos de Solé al entrenamiento no lo mejora.' },
   { titulo: 'El diseño basta para una planta nueva', texto: 'El techo calculado con el informe PVsyst da casi lo mismo que calibrarlo con datos: 14,6 % frente a 14,4 %.' },
   { titulo: 'Cada pieza aporta donde debe', texto: 'El clima ayuda sobre todo al día siguiente; el satélite y las vecinas, dentro del día; todo junto da lo mejor.' },
   { titulo: 'La física hace falta', texto: 'Sin el techo físico el error sube de 14,5 % a 14,8 % y antes de recalibrar el rango acierta menos (69 % frente a 75 %).' },

@@ -50,7 +50,7 @@ export function Pregunta() {
       intro="Que con solo el diseño y la ubicación de una planta, el modelo pronostique la energía de cada hora con su rango P10–P90. Y medir cuánto aporta cada fuente de información."
     >
       <ol className="exitos">
-        <li><span className="exito-n">Éxito 1</span>En plantas nunca vistas, igualar o superar a un modelo que sí conocía cada planta (15,7 % de error).</li>
+        <li><span className="exito-n">Éxito 1</span>En plantas nunca vistas, igualar o superar a un modelo de referencia entrenado con la historia de cada planta (15,7 % de error).</li>
         <li><span className="exito-n">Éxito 2</span>Que el rango P10–P90 contenga la energía real cerca del 80 % de las veces.</li>
         <li><span className="exito-n">Éxito 3</span>Saber qué pieza ayuda y cuánto: física, clima, satélite, plantas vecinas, deep learning.</li>
       </ol>
@@ -62,28 +62,26 @@ export function QueHabia() {
   return (
     <Seccion
       id="punto-de-partida"
-      ceja="El punto de partida"
-      titulo="Lo que había antes, y por qué no bastaba"
-      intro="Antes de este proyecto había dos intentos previos. Cada uno dejó algo útil, pero ninguno pronosticaba bien una planta nueva."
+      ceja="El reto"
+      titulo="Por qué no basta con un modelo por planta"
+      intro="La forma directa de pronosticar una planta es entrenar un modelo con su propia historia. Lo usamos como vara de comparación, y deja ver los dos problemas que este proyecto tenía que resolver."
     >
       <div className="rejilla dos">
         <article className="tarjeta borde-ambar">
-          <p className="etiqueta">Modelo anterior</p>
-          <h3>29 minigranjas de Solé</h3>
+          <p className="etiqueta">Modelo de referencia</p>
+          <h3>Entrenado con cada planta</h3>
           <ul className="lista">
-            <li>Datos de los medidores de 29 minigranjas, sin clima.</li>
-            <li>Una red LSTM con la física dentro de su estructura.</li>
-            <li>Error del día siguiente: <strong>15,7 %</strong>, pero el modelo ya conocía cada planta.</li>
-            <li className="limite">Límite: solo aprendía de esas 29 plantas. Con una planta nueva, el error subía a 15,9 %.</li>
+            <li>Una red LSTM con física, entrenada con la historia de 29 minigranjas de Solé, sin clima.</li>
+            <li>Error del día siguiente: <strong>15,7 %</strong>, pero porque ya conoce cada planta.</li>
+            <li className="limite">Problema: una planta nueva no tiene historia. Sin ella, el error sube a 15,9 %.</li>
           </ul>
         </article>
         <article className="tarjeta borde-azul">
-          <p className="etiqueta">Primer trabajo con XM, de Cristian</p>
-          <h3>Datos públicos de XM</h3>
+          <p className="etiqueta">Una trampa común</p>
+          <h3>Calibrar con toda la historia</h3>
           <ul className="lista">
-            <li>168 plantas solares de todo el país.</li>
-            <li>Clima y un techo físico por planta.</li>
-            <li className="limite">Límite: calibraba cada planta con toda su historia, incluidas las fechas de prueba. Sus errores se veían mejores de lo que eran.</li>
+            <li>Ajustar la escala de cada planta con todos sus datos, incluidas las fechas de prueba.</li>
+            <li className="limite">Problema: el error se ve mejor de lo que es, como estudiar con el examen resuelto.</li>
           </ul>
         </article>
       </div>

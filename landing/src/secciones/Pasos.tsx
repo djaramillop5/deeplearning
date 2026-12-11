@@ -9,7 +9,7 @@ export function Pasos() {
       tono="oscuro"
       ceja="Lo que hicimos"
       titulo="El proyecto en once pasos"
-      intro="Cada paso parte de lo que había, dice qué hicimos y qué obtuvimos. Los pasos 5 a 8 construyen el modelo pieza por pieza; cada pieza se agrega solo si baja el error. Los pasos 3, 4, 6, 7 y 8 muestran los datos reales de una misma minigranja de Solé: su informe de diseño, su techo físico, el clima, el satélite y sus vecinas."
+      intro="Cada paso dice cuál era el reto, qué hicimos y qué obtuvimos. Los pasos 5 a 8 construyen el modelo pieza por pieza; cada pieza se agrega solo si baja el error. Los pasos 3, 4, 6, 7 y 8 muestran los datos reales de una misma minigranja de Solé: su informe de diseño, su techo físico, el clima, el satélite y sus vecinas."
     >
       <ol className="pasos">
         {pasos.map((p) => (
@@ -28,7 +28,7 @@ export function Pasos() {
               )}
             </div>
             <div className="paso-cols">
-              <div><p className="col-tit">Qué había</p><p>{p.habia}</p></div>
+              <div><p className="col-tit">El reto</p><p>{p.habia}</p></div>
               <div><p className="col-tit">Qué hicimos</p><p>{p.hicimos}</p></div>
               <div className="obtuvimos"><p className="col-tit">Qué obtuvimos</p><p>{p.obtuvimos}</p></div>
             </div>

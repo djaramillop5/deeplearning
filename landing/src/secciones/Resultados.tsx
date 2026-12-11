@@ -66,8 +66,8 @@ export function Resultados() {
     <Seccion
       id="resultados"
       ceja="Resultados"
-      titulo="13,8 % en plantas que nunca vio, frente a 15,7 % de un modelo que las conocía"
-      intro="Salvo que se diga otra cosa, los resultados son de las minigranjas de Solé que el modelo nunca vio, entre el 1 de septiembre y el 8 de noviembre de 2026. De las 32 con diseño PVsyst, 29 tienen también pronóstico del modelo anterior, así que las comparaciones usan esas 29 para medir a todos en las mismas horas. En las 32, el error promedio por planta del modelo final es el mismo: 13,8 %."
+      titulo="13,8 % en plantas que nunca vio, frente a 15,7 % de un modelo entrenado con ellas"
+      intro="Salvo que se diga otra cosa, los resultados son de las minigranjas de Solé que el modelo nunca vio, entre el 1 de septiembre y el 8 de noviembre de 2026. De las 32 con diseño PVsyst, 29 tienen también pronóstico del modelo de referencia, así que las comparaciones usan esas 29 para medir a todos en las mismas horas. En las 32, el error promedio por planta del modelo final es el mismo: 13,8 %."
     >
       <div className="como-leer">
         <div><strong>Más bajo es mejor</strong>Son errores: cuánto se equivocó el pronóstico, en promedio, frente a lo que generó la planta.</div>

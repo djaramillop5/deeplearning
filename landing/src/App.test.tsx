@@ -31,9 +31,10 @@ describe('App', () => {
     expect(within(pasos).getAllByRole('listitem', { name: /^Paso \d+/ })).toHaveLength(11)
   })
 
-  it('reconoce el primer trabajo con XM, de Cristian', () => {
+  it('presenta el 15,7 % como modelo de referencia', () => {
     render(<App />)
-    expect(screen.getAllByText(/de Cristian/i).length).toBeGreaterThan(0)
+    expect(screen.getAllByText(/modelo de referencia/i).length).toBeGreaterThan(0)
+    expect(screen.queryAllByText(/modelo anterior/i)).toHaveLength(0)
   })
 
   it('no nombra plataformas internas ni minigranjas', () => {

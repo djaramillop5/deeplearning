@@ -52,7 +52,7 @@ function SemanaFirma() {
 
 export function Portada() {
   const final = datos.escalera.find((f) => f.modelo === 'Modelo final')!
-  const principal = datos.escalera.find((f) => f.modelo === 'Modelo anterior')!
+  const principal = datos.escalera.find((f) => f.modelo === 'Referencia: entrenada con cada planta')!
   return (
     <section id="inicio" className="portada oscuro">
       <div className="contenedor portada-rejilla">
@@ -71,7 +71,7 @@ export function Portada() {
             <span className="duelo-vs">vs</span>
             <div>
               <span className="duelo-cifra ambar">{pct(principal.dia)}</span>
-              <span className="duelo-texto">modelo anterior, que ya conocía cada planta</span>
+              <span className="duelo-texto">modelo de referencia, entrenado con cada planta</span>
             </div>
           </div>
           <p className="autores">

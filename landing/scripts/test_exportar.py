@@ -23,7 +23,7 @@ def r(v):
 
 def test_escalera(d):
     esperado = {
-        "Persistencia": (20.5, 21.4), "Climatología": (17.0, 17.7), "Modelo anterior": (15.7, 14.4),
+        "Persistencia": (20.5, 21.4), "Climatología": (17.0, 17.7), "Referencia: entrenada con cada planta": (15.7, 14.4),
         "Historia + física": (15.7, 14.4), "+ clima": (14.5, 13.6), "+ satélite": (14.3, 13.5),
         "+ grafos": (14.3, 13.2), "Modelo final": (13.8, 12.9),
     }
