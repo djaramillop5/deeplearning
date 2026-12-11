@@ -9,7 +9,8 @@ Proyecto final de **Deep Learning · Universidad Nacional de Colombia · 2026-2 
 Un solo modelo de deep learning, entrenado con 239 plantas solares de Colombia (datos públicos de XM),
 pronostica hora a hora la energía de 32 minigranjas de Solé que **nunca vio**, usando solo su diseño
 (PVsyst) y su ubicación. Error del día siguiente: **13,8 %** de la potencia AC por hora de sol, frente a
-15,7 % de un modelo que ya conocía cada planta. Para el portafolio, 3,5 % por hora (convención de 24 h).
+15,7 % de un modelo anterior que ya conocía cada planta (comparado en las mismas horas de las 29 minigranjas
+que ese modelo también pronosticó). Para el portafolio, 3,5 % por hora (convención de 24 h).
 Un segundo modelo pronostica la energía del mes con 5,6 % de error por planta.
 
 ## Contenido
