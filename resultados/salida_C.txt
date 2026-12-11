@@ -1,0 +1,19 @@
+2026-11-29 21:18:26.147230: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-29 21:18:50.073251: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+21:19:11 [region_fuera_Santander] pares train=217,081 val=16,988 test=2,247
+21:25:17   xgb s1: 366s
+2026-11-29 21:25:17.235703: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+21:53:28   sin_fisica s1: 24 épocas, val=0.01636, 1691s
+22:22:45   fisica_entrada s1: 25 épocas, val=0.01602, 1757s
+22:47:50   fisica_estructura s1: 21 épocas, val=0.01585, 1505s
+22:47:50 [region_fuera_Sucre] pares train=222,579 val=18,144 test=1,498
+22:57:53   xgb s1: 603s
+23:16:25   sin_fisica s1: 16 épocas, val=0.01631, 1112s
+23:39:59   fisica_entrada s1: 18 épocas, val=0.01613, 1414s
+00:12:59   fisica_estructura s1: 24 épocas, val=0.01560, 1979s
+00:12:59 [region_fuera_La_Guajira] pares train=231,315 val=18,332 test=749
+00:22:44   xgb s1: 585s
+00:52:12   sin_fisica s1: 25 épocas, val=0.01627, 1768s
+01:23:53   fisica_entrada s1: 25 épocas, val=0.01589, 1901s
+01:51:22   fisica_estructura s1: 21 épocas, val=0.01568, 1649s

@@ -1,0 +1,12 @@
+2026-11-30 01:46:49.754940: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 01:47:17.339203: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 01:47:41.337278: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+01:47:47   pocos datos 19 sin_fisica n=0 (0 d) s0 listo
+01:48:53   pocos datos 19 sin_fisica n=7 (7 d) s0 listo
+01:50:37   pocos datos 19 sin_fisica n=30 (30 d) s0 listo
+01:53:16   pocos datos 19 sin_fisica n=90 (90 d) s0 listo
+01:53:20   pocos datos 19 fisica_estructura n=0 (0 d) s0 listo
+01:54:08   pocos datos 19 fisica_estructura n=7 (7 d) s0 listo
+01:55:19   pocos datos 19 fisica_estructura n=30 (30 d) s0 listo
+01:57:43   pocos datos 19 fisica_estructura n=90 (90 d) s0 listo

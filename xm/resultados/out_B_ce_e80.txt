@@ -1,0 +1,6 @@
+2026-12-06 18:00:08.656079: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-06 18:00:20.248775: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+18:00:54 [xm_con_sole] ['clima_estructura'] plantas train=271 pares train=3,048,246 val=33,122 test Solé=23,968 test resto=177,481
+2026-12-06 18:00:54.150549: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+19:44:37   xm_con_sole clima_estructura_e80 s0: 80 épocas, val=0.01670, 6223s

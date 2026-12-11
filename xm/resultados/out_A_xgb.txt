@@ -1,0 +1,4 @@
+2026-12-06 16:19:48.617905: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-06 16:21:07.539079: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+16:22:28 [xm_sin_sole] ['xgb_clima'] plantas train=239 pares train=2,783,207 val=29,274 test Solé=23,968 test resto=177,481
+16:51:20   xm_sin_sole xgb_clima s0: 1732s

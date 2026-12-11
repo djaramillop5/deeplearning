@@ -1,0 +1,20 @@
+2026-11-30 00:19:41.945543: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 00:20:20.118949: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-30 00:20:50.308248: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+00:20:58   pocos datos 11 sin_fisica n=0 (0 d) s0 listo
+00:22:34   pocos datos 11 sin_fisica n=7 (7 d) s0 listo
+00:24:28   pocos datos 11 sin_fisica n=30 (30 d) s0 listo
+00:28:16   pocos datos 11 sin_fisica n=90 (90 d) s0 listo
+00:28:23   pocos datos 11 fisica_estructura n=0 (0 d) s0 listo
+00:29:58   pocos datos 11 fisica_estructura n=7 (7 d) s0 listo
+00:31:54   pocos datos 11 fisica_estructura n=30 (30 d) s0 listo
+00:35:52   pocos datos 11 fisica_estructura n=90 (90 d) s0 listo
+00:35:58   pocos datos 210 sin_fisica n=0 (0 d) s0 listo
+00:37:04   pocos datos 210 sin_fisica n=7 (7 d) s0 listo
+00:38:40   pocos datos 210 sin_fisica n=30 (18 d) s0 listo
+00:40:10   pocos datos 210 sin_fisica n=90 (18 d) s0 listo
+00:40:17   pocos datos 210 fisica_estructura n=0 (0 d) s0 listo
+00:41:34   pocos datos 210 fisica_estructura n=7 (7 d) s0 listo
+00:43:34   pocos datos 210 fisica_estructura n=30 (18 d) s0 listo
+00:45:12   pocos datos 210 fisica_estructura n=90 (18 d) s0 listo

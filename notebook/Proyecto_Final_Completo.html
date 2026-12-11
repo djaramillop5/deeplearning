@@ -8037,7 +8037,7 @@ Motivos de exclusión: {'útil': 271, 'sin datos de entrenamiento': 121, 'genera
 <div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">v</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">RAIZ</span><span class="o">.</span><span class="n">parent</span> <span class="o">/</span> <span class="s2">"Proyecto final"</span> <span class="o">/</span> <span class="s2">"revision_trabajo_XM"</span> <span class="o">/</span> <span class="s2">"verificacion_xm_vs_sole.csv"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">v</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">XM</span> <span class="o">/</span> <span class="s2">"datos"</span> <span class="o">/</span> <span class="s2">"verificacion_xm_vs_sole.csv"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Correlación horaria: mín </span><span class="si">{</span><span class="n">v</span><span class="p">[</span><span class="s1">'corr'</span><span class="p">]</span><span class="o">.</span><span class="n">min</span><span class="p">()</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> · energía XM / Solé: </span><span class="si">{</span><span class="n">v</span><span class="o">.</span><span class="n">energia_xm_sobre_sole</span><span class="o">.</span><span class="n">min</span><span class="p">()</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">–</span><span class="si">{</span><span class="n">v</span><span class="o">.</span><span class="n">energia_xm_sobre_sole</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">v</span><span class="p">[[</span><span class="s2">"project_id"</span><span class="p">,</span> <span class="s2">"codigo_xm"</span><span class="p">,</span> <span class="s2">"nombre_xm"</span><span class="p">,</span> <span class="s2">"dias_comunes"</span><span class="p">,</span> <span class="s2">"corr"</span><span class="p">,</span> <span class="s2">"energia_xm_sobre_sole"</span><span class="p">,</span> <span class="s2">"pct_horas_dif_menor_1kwh"</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">))</span>
 <span class="n">g</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">XM</span> <span class="o">/</span> <span class="s2">"datos"</span> <span class="o">/</span> <span class="s2">"gaia_xm.csv"</span><span class="p">)</span>
@@ -8223,9 +8223,13 @@ Motivos de exclusión: {'útil': 271, 'sin datos de entrenamiento': 121, 'genera
 <div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">dis</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">XM</span> <span class="o">/</span> <span class="s2">"datos"</span> <span class="o">/</span> <span class="s2">"diseno_sole.csv"</span><span class="p">)</span>
-<span class="n">display</span><span class="p">(</span><span class="n">dis</span><span class="p">[[</span><span class="s2">"project_id"</span><span class="p">,</span> <span class="s2">"kwp"</span><span class="p">,</span> <span class="s2">"kwac"</span><span class="p">,</span> <span class="s2">"dc_ac"</span><span class="p">,</span> <span class="s2">"seguidor"</span><span class="p">,</span> <span class="s2">"inclinacion_fija"</span><span class="p">,</span> <span class="s2">"bifacial"</span><span class="p">,</span> <span class="s2">"suciedad_pct"</span><span class="p">,</span> <span class="s2">"prod_especifica_kwh_kwp"</span><span class="p">]]</span><span class="o">.</span><span class="n">describe</span><span class="p">(</span><span class="n">include</span><span class="o">=</span><span class="s2">"all"</span><span class="p">)</span><span class="o">.</span><span class="n">T</span><span class="p">[[</span><span class="s2">"count"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">,</span> <span class="s2">"min"</span><span class="p">,</span> <span class="s2">"max"</span><span class="p">]]</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Estructura fija:"</span><span class="p">,</span> <span class="n">dis</span><span class="p">[</span><span class="o">~</span><span class="n">dis</span><span class="o">.</span><span class="n">seguidor</span><span class="p">]</span><span class="o">.</span><span class="n">project_id</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="n">XM</span> <span class="o">/</span> <span class="s2">"datos"</span> <span class="o">/</span> <span class="s2">"diseno_sole.csv"</span>   <span class="c1"># privado de Solé: no está en el repositorio</span>
+<span class="k">if</span> <span class="n">f</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+    <span class="n">dis</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">f</span><span class="p">)</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">dis</span><span class="p">[[</span><span class="s2">"project_id"</span><span class="p">,</span> <span class="s2">"kwp"</span><span class="p">,</span> <span class="s2">"kwac"</span><span class="p">,</span> <span class="s2">"dc_ac"</span><span class="p">,</span> <span class="s2">"seguidor"</span><span class="p">,</span> <span class="s2">"inclinacion_fija"</span><span class="p">,</span> <span class="s2">"bifacial"</span><span class="p">,</span> <span class="s2">"suciedad_pct"</span><span class="p">,</span> <span class="s2">"prod_especifica_kwh_kwp"</span><span class="p">]]</span><span class="o">.</span><span class="n">describe</span><span class="p">(</span><span class="n">include</span><span class="o">=</span><span class="s2">"all"</span><span class="p">)</span><span class="o">.</span><span class="n">T</span><span class="p">[[</span><span class="s2">"count"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">,</span> <span class="s2">"min"</span><span class="p">,</span> <span class="s2">"max"</span><span class="p">]]</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Estructura fija:"</span><span class="p">,</span> <span class="n">dis</span><span class="p">[</span><span class="o">~</span><span class="n">dis</span><span class="o">.</span><span class="n">seguidor</span><span class="p">]</span><span class="o">.</span><span class="n">project_id</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"La tabla de diseño PVsyst es privada de Solé y no está en el repositorio."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -10536,7 +10540,7 @@ Entradas: [(None, 48, 10), (None, 24, 28), (None, 8, 12, 4), (None, 8, 3), (None
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="8.-C%C3%B3mo-reproducir">8. Cómo reproducir<a class="anchor-link" href="#8.-C%C3%B3mo-reproducir">¶</a></h2><p>Todo está en <code>Proyecto_Final/xm/</code>. Orden de ejecución, con el tiempo aproximado en CPU:</p>
+<h2 id="8.-C%C3%B3mo-reproducir">8. Cómo reproducir<a class="anchor-link" href="#8.-C%C3%B3mo-reproducir">¶</a></h2><p>Todo está en la carpeta <code>xm/</code> del repositorio; el modelo de referencia, en <code>src/</code>. Los datos públicos ya descargados (XM, clima y satélite) vienen incluidos, así que las descargas se pueden saltar. Los pasos marcados con * necesitan datos privados de Solé que no se publican (diseño PVsyst y GAIA); sin ellos lo demás corre igual y las minigranjas usan un techo calibrado con datos. Orden de ejecución, con el tiempo aproximado en CPU:</p>
 <table>
 <thead>
 <tr>
@@ -10552,18 +10556,18 @@ Entradas: [(None, 48, 10), (None, 24, 28), (None, 8, 12, 4), (None, 8, 3), (None
 <td>~30 min</td>
 </tr>
 <tr>
-<td>Diseño PVsyst</td>
+<td>Diseño PVsyst *</td>
 <td><code>diseno_pvsyst.py</code></td>
 <td>1 min</td>
 </tr>
 <tr>
-<td>Cruce GAIA ↔ XM (requiere la llave de GAIA)</td>
+<td>Cruce GAIA ↔ XM *</td>
 <td><code>gaia_mapear.py</code></td>
 <td>10 min</td>
 </tr>
 <tr>
 <td>Conjunto con techo físico</td>
-<td><code>preparar_xm.py</code> y <code>ajustar_techo_diseno.py</code></td>
+<td><code>preparar_xm.py</code> y <code>ajustar_techo_diseno.py</code> *</td>
 <td>15 min</td>
 </tr>
 <tr>
@@ -10587,7 +10591,7 @@ Entradas: [(None, 48, 10), (None, 24, 28), (None, 8, 12, 4), (None, 8, 3), (None
 <td>15 min</td>
 </tr>
 <tr>
-<td>Pronóstico mensual</td>
+<td>Pronóstico mensual *</td>
 <td><code>mensual.py</code></td>
 <td>5 min</td>
 </tr>

@@ -1,0 +1,2 @@
+20:12:52 [temporal] pares train=241,444 val=18,993 test=21,721
+20:18:25   xgb s0: 167s

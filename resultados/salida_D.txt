@@ -1,0 +1,24 @@
+2026-11-29 21:18:27.293932: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-29 21:18:50.658132: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+21:19:13 [planta_fuera_0] pares train=185,207 val=15,644 test=3,745
+21:26:12   xgb s0: 315s
+2026-11-29 21:26:12.961071: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+21:46:35   sin_fisica s0: 25 épocas, val=0.01607, 1223s
+22:10:30   fisica_estructura s0: 25 épocas, val=0.01542, 1435s
+22:10:30 [planta_fuera_1] pares train=219,215 val=15,644 test=3,745
+22:18:22   xgb s0: 389s
+22:41:54   sin_fisica s0: 25 épocas, val=0.01624, 1412s
+23:03:46   fisica_estructura s0: 22 épocas, val=0.01568, 1312s
+23:03:47 [planta_fuera_2] pares train=189,407 val=15,644 test=3,745
+23:13:52   xgb s0: 491s
+23:38:36   sin_fisica s0: 25 épocas, val=0.01616, 1485s
+00:06:08   fisica_estructura s0: 24 épocas, val=0.01575, 1652s
+00:06:08 [planta_fuera_3] pares train=230,112 val=16,316 test=2,996
+00:17:03   xgb s0: 522s
+00:38:53   sin_fisica s0: 22 épocas, val=0.01625, 1310s
+01:02:07   fisica_estructura s0: 25 épocas, val=0.01554, 1394s
+01:02:07 [planta_fuera_4] pares train=199,896 val=16,316 test=2,996
+01:09:56   xgb s0: 375s
+01:34:03   sin_fisica s0: 24 épocas, val=0.01634, 1447s
+01:51:06   fisica_estructura s0: 19 épocas, val=0.01593, 1023s

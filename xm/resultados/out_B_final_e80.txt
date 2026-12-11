@@ -1,0 +1,8 @@
+2026-12-07 00:35:52.523765: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-07 00:36:02.419123: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+00:37:11   grafo: vecinas por planta (mediana) = 8
+00:37:13 [xm_con_sole] ['gnn_nwp_estructura'] plantas train=271 pares train=3,048,246 val=33,122 test Solé=23,968 test resto=177,481
+2026-12-07 00:37:13.440327: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-07 00:37:42.468182: E tensorflow/core/util/util.cc:131] oneDNN supports DT_INT32 only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+01:31:30   xm_con_sole gnn_nwp_estructura_e80 s0: 47 épocas, val=0.01640, 3257s

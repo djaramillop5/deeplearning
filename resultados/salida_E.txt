@@ -1,0 +1,28 @@
+2026-11-29 22:38:33.677268: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-29 22:39:04.221679: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-29 22:39:29.190187: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+22:39:34   pocos datos 21 sin_fisica n=0 (0 d) s0 listo
+22:40:54   pocos datos 21 sin_fisica n=7 (7 d) s0 listo
+22:42:54   pocos datos 21 sin_fisica n=30 (30 d) s0 listo
+22:46:54   pocos datos 21 sin_fisica n=90 (90 d) s0 listo
+22:47:03   pocos datos 21 fisica_estructura n=0 (0 d) s0 listo
+22:49:06   pocos datos 21 fisica_estructura n=7 (7 d) s0 listo
+22:51:25   pocos datos 21 fisica_estructura n=30 (30 d) s0 listo
+22:55:25   pocos datos 21 fisica_estructura n=90 (90 d) s0 listo
+22:55:35   pocos datos 27 sin_fisica n=0 (0 d) s0 listo
+22:57:01   pocos datos 27 sin_fisica n=7 (7 d) s0 listo
+22:59:21   pocos datos 27 sin_fisica n=30 (30 d) s0 listo
+23:03:35   pocos datos 27 sin_fisica n=90 (90 d) s0 listo
+23:03:42   pocos datos 27 fisica_estructura n=0 (0 d) s0 listo
+23:04:51   pocos datos 27 fisica_estructura n=7 (7 d) s0 listo
+23:07:06   pocos datos 27 fisica_estructura n=30 (30 d) s0 listo
+23:10:55   pocos datos 27 fisica_estructura n=90 (90 d) s0 listo
+23:11:00   pocos datos 28 sin_fisica n=0 (0 d) s0 listo
+23:11:55   pocos datos 28 sin_fisica n=7 (7 d) s0 listo
+23:13:49   pocos datos 28 sin_fisica n=30 (30 d) s0 listo
+23:18:21   pocos datos 28 sin_fisica n=90 (90 d) s0 listo
+23:18:28   pocos datos 28 fisica_estructura n=0 (0 d) s0 listo
+23:20:02   pocos datos 28 fisica_estructura n=7 (7 d) s0 listo
+23:22:22   pocos datos 28 fisica_estructura n=30 (30 d) s0 listo
+23:27:14   pocos datos 28 fisica_estructura n=90 (90 d) s0 listo

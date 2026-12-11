@@ -1,0 +1,163 @@
+            tarea             experimento             modelo   semilla          calibracion  n_horas  MAE_pct_kwp  skill_RMSE_pct  cobertura_80  WAPE_diario_pct
+0   dia_siguiente             xm_sin_sole   clima_estructura        s0             original    21120       14.578          32.024         0.756           15.958
+1   dia_siguiente             xm_sin_sole   clima_estructura        s0  conforme_adaptativa    21120       14.578          32.024         0.791           15.958
+2   dia_siguiente             xm_sin_sole   clima_estructura        s1             original    21120       14.601          32.436         0.759           15.405
+3   dia_siguiente             xm_sin_sole   clima_estructura        s1  conforme_adaptativa    21120       14.601          32.436         0.785           15.405
+4   dia_siguiente             xm_sin_sole   clima_estructura  ensamble             original    21120       14.500          32.607         0.760           15.496
+5   dia_siguiente             xm_sin_sole   clima_estructura  ensamble  conforme_adaptativa    21120       14.500          32.607         0.788           15.496
+6   dia_siguiente             xm_sin_sole   clima_sin_fisica        s0             original    21120       15.556          30.972         0.695           16.923
+7   dia_siguiente             xm_sin_sole   clima_sin_fisica        s0  conforme_adaptativa    21120       15.556          30.972         0.782           16.923
+8   dia_siguiente             xm_sin_sole       climatologia        s0             original    21120       17.042          23.779         0.787           20.003
+9   dia_siguiente             xm_sin_sole       climatologia        s0  conforme_adaptativa    21120       17.042          23.779         0.803           20.003
+10  dia_siguiente             xm_sin_sole  fisica_estructura        s0             original    21120       15.858          28.045         0.767           18.231
+11  dia_siguiente             xm_sin_sole  fisica_estructura        s0  conforme_adaptativa    21120       15.858          28.045         0.790           18.231
+12  dia_siguiente             xm_sin_sole  fisica_estructura        s1             original    21120       15.936          27.391         0.747           18.351
+13  dia_siguiente             xm_sin_sole  fisica_estructura        s1  conforme_adaptativa    21120       15.936          27.391         0.793           18.351
+14  dia_siguiente             xm_sin_sole  fisica_estructura        s2             original    21120       15.766          27.217         0.742           18.091
+15  dia_siguiente             xm_sin_sole  fisica_estructura        s2  conforme_adaptativa    21120       15.766          27.217         0.788           18.091
+16  dia_siguiente             xm_sin_sole  fisica_estructura  ensamble             original    21120       15.787          27.932         0.754           18.138
+17  dia_siguiente             xm_sin_sole  fisica_estructura  ensamble  conforme_adaptativa    21120       15.787          27.932         0.789           18.138
+18  dia_siguiente             xm_sin_sole       persistencia        s0             original    21120       20.467           0.000         0.023           26.098
+19  dia_siguiente             xm_sin_sole         sin_fisica        s0             original    21120       16.632          25.867         0.667           19.350
+20  dia_siguiente             xm_sin_sole         sin_fisica        s0  conforme_adaptativa    21120       16.632          25.867         0.787           19.350
+21  dia_siguiente             xm_sin_sole         sin_fisica        s1             original    21120       17.116          24.411         0.660           20.414
+22  dia_siguiente             xm_sin_sole         sin_fisica        s1  conforme_adaptativa    21120       17.116          24.411         0.790           20.414
+23  dia_siguiente             xm_sin_sole         sin_fisica  ensamble             original    21120       16.831          25.373         0.664           19.825
+24  dia_siguiente             xm_sin_sole         sin_fisica  ensamble  conforme_adaptativa    21120       16.831          25.373         0.788           19.825
+25  dia_siguiente             xm_con_sole  fisica_estructura        s0             original    21120       15.843          27.176         0.744           18.377
+26  dia_siguiente             xm_con_sole  fisica_estructura        s0  conforme_adaptativa    21120       15.843          27.176         0.785           18.377
+27  dia_siguiente             xm_con_sole         sin_fisica        s0             original    21120       16.568          25.085         0.679           19.676
+28  dia_siguiente             xm_con_sole         sin_fisica        s0  conforme_adaptativa    21120       16.568          25.085         0.781           19.676
+29  dia_siguiente  principal_planta_nueva  fisica_estructura        s0             original    21120       15.910          26.553         0.724           19.181
+30  dia_siguiente  principal_planta_nueva         sin_fisica        s0             original    21120       16.366          24.536         0.724           19.924
+31  dia_siguiente  principal_planta_nueva                xgb        s0             original    21120       16.361          25.055         0.709           19.736
+32  dia_siguiente      principal_temporal  fisica_estructura        s0             original    21120       15.762          27.166         0.717           18.950
+33  dia_siguiente      principal_temporal  fisica_estructura        s1             original    21120       15.664          27.748         0.713           18.500
+34  dia_siguiente      principal_temporal  fisica_estructura        s2             original    21120       15.792          27.404         0.691           19.084
+35  dia_siguiente      principal_temporal  fisica_estructura  ensamble             original    21120       15.688          27.719         0.708           18.774
+36  dia_siguiente      principal_temporal         sin_fisica        s0             original    21120       16.151          25.394         0.746           19.401
+37  dia_siguiente      principal_temporal         sin_fisica        s1             original    21120       16.167          25.613         0.734           19.577
+38  dia_siguiente      principal_temporal         sin_fisica        s2             original    21120       16.220          24.532         0.747           19.880
+39  dia_siguiente      principal_temporal         sin_fisica  ensamble             original    21120       16.151          25.298         0.746           19.592
+40  dia_siguiente      principal_temporal                xgb        s0             original    21120       16.118          25.865         0.715           19.217
+41  dia_siguiente      principal_temporal                xgb        s1             original    21120       16.207          25.816         0.705           19.344
+42  dia_siguiente      principal_temporal                xgb        s2             original    21120       16.111          25.857         0.703           19.325
+43  dia_siguiente      principal_temporal                xgb  ensamble             original    21120       16.132          25.931         0.708           19.279
+44       intradia             xm_sin_sole   clima_estructura        s0             original    93582       13.831          37.405         0.783              NaN
+45       intradia             xm_sin_sole   clima_estructura        s0  conforme_adaptativa    93582       13.831          37.405         0.792              NaN
+46       intradia             xm_sin_sole   clima_estructura        s1             original    93582       13.901          37.423         0.780              NaN
+47       intradia             xm_sin_sole   clima_estructura        s1  conforme_adaptativa    93582       13.901          37.423         0.790              NaN
+48       intradia             xm_sin_sole   clima_estructura  ensamble             original    93582       13.802          37.689         0.784              NaN
+49       intradia             xm_sin_sole   clima_estructura  ensamble  conforme_adaptativa    93582       13.802          37.689         0.791              NaN
+50       intradia             xm_sin_sole   clima_sin_fisica        s0             original    93582       14.997          35.560         0.683              NaN
+51       intradia             xm_sin_sole   clima_sin_fisica        s0  conforme_adaptativa    93582       14.997          35.560         0.790              NaN
+52       intradia             xm_sin_sole       climatologia        s0             original    93582       17.732          24.163         0.799              NaN
+53       intradia             xm_sin_sole       climatologia        s0  conforme_adaptativa    93582       17.732          24.163         0.799              NaN
+54       intradia             xm_sin_sole  fisica_estructura        s0             original    93582       14.524          34.598         0.788              NaN
+55       intradia             xm_sin_sole  fisica_estructura        s0  conforme_adaptativa    93582       14.524          34.598         0.785              NaN
+56       intradia             xm_sin_sole  fisica_estructura        s1             original    93582       14.551          34.974         0.776              NaN
+57       intradia             xm_sin_sole  fisica_estructura        s1  conforme_adaptativa    93582       14.551          34.974         0.787              NaN
+58       intradia             xm_sin_sole  fisica_estructura        s2             original    93582       14.503          34.706         0.760              NaN
+59       intradia             xm_sin_sole  fisica_estructura        s2  conforme_adaptativa    93582       14.503          34.706         0.786              NaN
+60       intradia             xm_sin_sole  fisica_estructura  ensamble             original    93582       14.458          35.068         0.777              NaN
+61       intradia             xm_sin_sole  fisica_estructura  ensamble  conforme_adaptativa    93582       14.458          35.068         0.785              NaN
+62       intradia             xm_sin_sole       persistencia        s0             original    93582       21.430           0.000         0.015              NaN
+63       intradia             xm_sin_sole         sin_fisica        s0             original    93582       15.304          33.544         0.694              NaN
+64       intradia             xm_sin_sole         sin_fisica        s0  conforme_adaptativa    93582       15.304          33.544         0.785              NaN
+65       intradia             xm_sin_sole         sin_fisica        s1             original    93582       15.822          32.060         0.652              NaN
+66       intradia             xm_sin_sole         sin_fisica        s1  conforme_adaptativa    93582       15.822          32.060         0.789              NaN
+67       intradia             xm_sin_sole         sin_fisica  ensamble             original    93582       15.505          33.067         0.678              NaN
+68       intradia             xm_sin_sole         sin_fisica  ensamble  conforme_adaptativa    93582       15.505          33.067         0.786              NaN
+69       intradia             xm_con_sole  fisica_estructura        s0             original    93582       14.656          33.851         0.770              NaN
+70       intradia             xm_con_sole  fisica_estructura        s0  conforme_adaptativa    93582       14.656          33.851         0.783              NaN
+71       intradia             xm_con_sole         sin_fisica        s0             original    93582       15.422          33.149         0.686              NaN
+72       intradia             xm_con_sole         sin_fisica        s0  conforme_adaptativa    93582       15.422          33.149         0.782              NaN
+73       intradia  principal_planta_nueva  fisica_estructura        s0             original    93582       14.659          33.792         0.741              NaN
+74       intradia  principal_planta_nueva         sin_fisica        s0             original    93582       15.598          30.309         0.718              NaN
+75       intradia  principal_planta_nueva                xgb        s0             original    93582       15.820          29.849         0.724              NaN
+76       intradia      principal_temporal  fisica_estructura        s0             original    93582       14.514          34.488         0.726              NaN
+77       intradia      principal_temporal  fisica_estructura        s1             original    93582       14.540          34.288         0.739              NaN
+78       intradia      principal_temporal  fisica_estructura        s2             original    93582       14.442          34.560         0.727              NaN
+79       intradia      principal_temporal  fisica_estructura  ensamble             original    93582       14.427          34.752         0.734              NaN
+80       intradia      principal_temporal         sin_fisica        s0             original    93582       15.379          30.625         0.743              NaN
+81       intradia      principal_temporal         sin_fisica        s1             original    93582       15.864          29.096         0.720              NaN
+82       intradia      principal_temporal         sin_fisica        s2             original    93582       15.469          29.992         0.749              NaN
+83       intradia      principal_temporal         sin_fisica  ensamble             original    93582       15.508          30.184         0.742              NaN
+84       intradia      principal_temporal                xgb        s0             original    93582       15.617          30.338         0.728              NaN
+85       intradia      principal_temporal                xgb        s1             original    93582       15.647          30.611         0.722              NaN
+86       intradia      principal_temporal                xgb        s2             original    93582       15.529          30.687         0.721              NaN
+87       intradia      principal_temporal                xgb  ensamble             original    93582       15.580          30.643         0.724              NaN
+            tarea             modelo           techo  n_horas  MAE_pct_kwp  RMSE_pct_kwp  sesgo_pct_kwp  pinball_pct_kwp  cobertura_80  ancho_80_pct_kwp  MAE_diario_kwh_kwp  WAPE_diario_pct
+0   dia_siguiente   clima_estructura            y_cs    23148       14.614        20.096          3.048            4.476         0.756         44.161999               1.031           16.007
+1   dia_siguiente   clima_estructura  y_cs_cal_train    23148       14.149        19.421          1.957            4.355         0.588         41.525002               2.056           31.927
+2   dia_siguiente   clima_estructura   y_cs_cal_todo    23148       14.443        19.798          2.436            4.398         0.746         43.292000               1.007           15.642
+3   dia_siguiente  fisica_estructura            y_cs    23148       15.912        21.314          0.808            4.835         0.766         49.909000               1.178           18.299
+4   dia_siguiente  fisica_estructura  y_cs_cal_train    23148       15.736        20.817         -0.250            4.762         0.589         47.129002               2.204           34.233
+5   dia_siguiente  fisica_estructura   y_cs_cal_todo    23148       15.965        21.178          0.270            4.792         0.747         48.696999               1.175           18.248
+6        intradia   clima_estructura            y_cs   102600       13.893        19.126          2.884            4.294         0.781         44.058998                 NaN              NaN
+7        intradia   clima_estructura  y_cs_cal_train   102600       13.551        18.616          1.728            4.201         0.603         41.407001                 NaN              NaN
+8        intradia   clima_estructura   y_cs_cal_todo   102600       13.744        18.882          2.173            4.225         0.767         42.966000                 NaN              NaN
+9        intradia  fisica_estructura            y_cs   102600       14.600        20.000          2.075            4.534         0.786         47.400002                 NaN              NaN
+10       intradia  fisica_estructura  y_cs_cal_train   102600       14.382        19.593          1.389            4.451         0.609         44.488998                 NaN              NaN
+11       intradia  fisica_estructura   y_cs_cal_todo   102600       14.545        19.839          1.622            4.472         0.774         45.987999                 NaN              NaN
+            tarea             modelo          region  plantas  MAE_pct_kwp  cobertura_80
+0   dia_siguiente   clima_estructura           todas      238       12.317         0.780
+1   dia_siguiente   clima_estructura          Andina       70       11.559         0.803
+2   dia_siguiente   clima_estructura          Caribe      112       12.562         0.775
+3   dia_siguiente   clima_estructura       Orinoquia       19       13.427         0.778
+4   dia_siguiente   clima_estructura  Pacifica-Valle       37       12.454         0.749
+5   dia_siguiente   clima_sin_fisica           todas      238       12.971         0.797
+6   dia_siguiente   clima_sin_fisica          Andina       70       12.169         0.826
+7   dia_siguiente   clima_sin_fisica          Caribe      112       13.327         0.792
+8   dia_siguiente   clima_sin_fisica       Orinoquia       19       14.082         0.814
+9   dia_siguiente   clima_sin_fisica  Pacifica-Valle       37       12.802         0.739
+10  dia_siguiente       climatologia           todas      238       14.029         0.834
+11  dia_siguiente       climatologia          Andina       70       12.983         0.860
+12  dia_siguiente       climatologia          Caribe      112       14.503         0.818
+13  dia_siguiente       climatologia       Orinoquia       19       14.354         0.832
+14  dia_siguiente       climatologia  Pacifica-Valle       37       14.535         0.828
+15  dia_siguiente  fisica_estructura           todas      238       13.278         0.783
+16  dia_siguiente  fisica_estructura          Andina       70       12.336         0.818
+17  dia_siguiente  fisica_estructura          Caribe      112       13.797         0.769
+18  dia_siguiente  fisica_estructura       Orinoquia       19       13.926         0.784
+19  dia_siguiente  fisica_estructura  Pacifica-Valle       37       13.140         0.755
+20  dia_siguiente       persistencia           todas      238       17.136         0.020
+21  dia_siguiente       persistencia          Andina       70       15.683         0.009
+22  dia_siguiente       persistencia          Caribe      112       18.112         0.015
+23  dia_siguiente       persistencia       Orinoquia       19       17.683         0.017
+24  dia_siguiente       persistencia  Pacifica-Valle       37       16.579         0.068
+25  dia_siguiente         sin_fisica           todas      238       13.693         0.794
+26  dia_siguiente         sin_fisica          Andina       70       12.759         0.829
+27  dia_siguiente         sin_fisica          Caribe      112       14.292         0.785
+28  dia_siguiente         sin_fisica       Orinoquia       19       14.206         0.793
+29  dia_siguiente         sin_fisica  Pacifica-Valle       37       13.336         0.743
+30       intradia   clima_estructura           todas      238       12.275         0.782
+31       intradia   clima_estructura          Andina       70       11.402         0.799
+32       intradia   clima_estructura          Caribe      112       12.534         0.778
+33       intradia   clima_estructura       Orinoquia       19       13.122         0.770
+34       intradia   clima_estructura  Pacifica-Valle       37       12.817         0.762
+35       intradia   clima_sin_fisica           todas      238       12.944         0.794
+36       intradia   clima_sin_fisica          Andina       70       12.121         0.819
+37       intradia   clima_sin_fisica          Caribe      112       13.209         0.792
+38       intradia   clima_sin_fisica       Orinoquia       19       13.786         0.802
+39       intradia   clima_sin_fisica  Pacifica-Valle       37       13.352         0.733
+40       intradia       climatologia           todas      238       15.196         0.826
+41       intradia       climatologia          Andina       70       14.059         0.849
+42       intradia       climatologia          Caribe      112       15.717         0.814
+43       intradia       climatologia       Orinoquia       19       15.016         0.826
+44       intradia       climatologia  Pacifica-Valle       37       16.097         0.819
+45       intradia  fisica_estructura           todas      238       12.793         0.794
+46       intradia  fisica_estructura          Andina       70       11.921         0.821
+47       intradia  fisica_estructura          Caribe      112       13.149         0.785
+48       intradia  fisica_estructura       Orinoquia       19       13.201         0.783
+49       intradia  fisica_estructura  Pacifica-Valle       37       13.272         0.768
+50       intradia       persistencia           todas      238       18.570         0.013
+51       intradia       persistencia          Andina       70       16.831         0.006
+52       intradia       persistencia          Caribe      112       19.683         0.009
+53       intradia       persistencia       Orinoquia       19       18.713         0.015
+54       intradia       persistencia  Pacifica-Valle       37       18.472         0.043
+55       intradia         sin_fisica           todas      238       13.315         0.790
+56       intradia         sin_fisica          Andina       70       12.485         0.817
+57       intradia         sin_fisica          Caribe      112       13.684         0.786
+58       intradia         sin_fisica       Orinoquia       19       13.596         0.788
+59       intradia         sin_fisica  Pacifica-Valle       37       13.731         0.736

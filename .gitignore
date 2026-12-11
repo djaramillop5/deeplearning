@@ -1,3 +1,23 @@
 node_modules
 .DS_Store
 Thumbs.db
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Se regeneran con el código (pesados)
+xm/datos/dataset_xm.parquet
+xm/datos/tmp/
+xm/resultados/pred/
+xm/resultados/respaldos/
+xm/resultados/mensual/rasgos.parquet
+/resultados/pred/
+/resultados/modelos/
+
+# Datos privados de Solé: nunca se publican
+/datos_privados_sole/
+/datos/
+xm/datos/diseno_sole.csv
+xm/datos/pvsyst_mensual_sole.csv
+xm/datos/gaia_fronteras.json
+.env

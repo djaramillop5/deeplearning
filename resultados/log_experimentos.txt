@@ -1,0 +1,113 @@
+21:19:01 [temporal] pares train=242,116 val=19,004 test=21,721
+21:19:11 [region_fuera_Santander] pares train=217,081 val=16,988 test=2,247
+21:19:12 [region_fuera_Santander] pares train=217,081 val=16,988 test=2,247
+21:19:13 [planta_fuera_0] pares train=185,207 val=15,644 test=3,745
+21:25:17   xgb s1: 366s
+21:26:12   xgb s0: 315s
+21:26:21   xgb s0: 325s
+21:28:24   xgb s0: 360s
+21:46:35   sin_fisica s0: 25 épocas, val=0.01607, 1223s
+21:52:40   sin_fisica s0: 25 épocas, val=0.01630, 1579s
+21:53:28   sin_fisica s1: 24 épocas, val=0.01636, 1691s
+21:57:51   sin_fisica s0: 25 épocas, val=0.01623, 1767s
+22:10:30   fisica_estructura s0: 25 épocas, val=0.01542, 1435s
+22:10:30 [planta_fuera_1] pares train=219,215 val=15,644 test=3,745
+22:17:45   fisica_entrada s0: 25 épocas, val=0.01593, 1505s
+22:18:22   xgb s0: 389s
+22:22:45   fisica_entrada s1: 25 épocas, val=0.01602, 1757s
+22:27:02   fisica_entrada s0: 25 épocas, val=0.01586, 1751s
+22:38:11   fisica_estructura s0: 20 épocas, val=0.01582, 1226s
+22:38:11 [region_fuera_Sucre] pares train=222,579 val=18,144 test=1,498
+22:39:34   pocos datos 21 sin_fisica n=0 (0 d) s0 listo
+22:40:54   pocos datos 21 sin_fisica n=7 (7 d) s0 listo
+22:41:54   sin_fisica s0: 25 épocas, val=0.01624, 1412s
+22:42:54   pocos datos 21 sin_fisica n=30 (30 d) s0 listo
+22:46:54   pocos datos 21 sin_fisica n=90 (90 d) s0 listo
+22:47:03   pocos datos 21 fisica_estructura n=0 (0 d) s0 listo
+22:47:50   fisica_estructura s1: 21 épocas, val=0.01585, 1505s
+22:47:50 [region_fuera_Sucre] pares train=222,579 val=18,144 test=1,498
+22:49:06   pocos datos 21 fisica_estructura n=7 (7 d) s0 listo
+22:50:24   xgb s0: 568s
+22:51:25   pocos datos 21 fisica_estructura n=30 (30 d) s0 listo
+22:55:25   pocos datos 21 fisica_estructura n=90 (90 d) s0 listo
+22:55:35   pocos datos 27 sin_fisica n=0 (0 d) s0 listo
+22:56:07   fisica_estructura s0: 24 épocas, val=0.01570, 1744s
+22:57:01   pocos datos 27 sin_fisica n=7 (7 d) s0 listo
+22:57:53   xgb s1: 603s
+22:59:21   pocos datos 27 sin_fisica n=30 (30 d) s0 listo
+23:03:35   pocos datos 27 sin_fisica n=90 (90 d) s0 listo
+23:03:42   pocos datos 27 fisica_estructura n=0 (0 d) s0 listo
+23:03:46   fisica_estructura s0: 22 épocas, val=0.01568, 1312s
+23:03:47 [planta_fuera_2] pares train=189,407 val=15,644 test=3,745
+23:04:51   pocos datos 27 fisica_estructura n=7 (7 d) s0 listo
+23:05:19   xgb s1: 552s
+23:07:06   pocos datos 27 fisica_estructura n=30 (30 d) s0 listo
+23:10:55   pocos datos 27 fisica_estructura n=90 (90 d) s0 listo
+23:11:00   pocos datos 28 sin_fisica n=0 (0 d) s0 listo
+23:11:55   pocos datos 28 sin_fisica n=7 (7 d) s0 listo
+23:13:49   pocos datos 28 sin_fisica n=30 (30 d) s0 listo
+23:13:52   xgb s0: 491s
+23:15:26   sin_fisica s0: 25 épocas, val=0.01613, 1502s
+23:16:25   sin_fisica s1: 16 épocas, val=0.01631, 1112s
+23:18:21   pocos datos 28 sin_fisica n=90 (90 d) s0 listo
+23:18:28   pocos datos 28 fisica_estructura n=0 (0 d) s0 listo
+23:20:02   pocos datos 28 fisica_estructura n=7 (7 d) s0 listo
+23:22:22   pocos datos 28 fisica_estructura n=30 (30 d) s0 listo
+23:27:14   pocos datos 28 fisica_estructura n=90 (90 d) s0 listo
+23:29:10 [temporal] pares train=242,116 val=19,004 test=21,721
+23:30:25   sin_fisica s1: 20 épocas, val=0.01637, 1506s
+23:38:36   sin_fisica s0: 25 épocas, val=0.01616, 1485s
+23:39:59   fisica_entrada s1: 18 épocas, val=0.01613, 1414s
+23:45:37   fisica_entrada s0: 25 épocas, val=0.01574, 1811s
+00:04:22   fisica_entrada s1: 25 épocas, val=0.01594, 2037s
+00:06:08   fisica_estructura s0: 24 épocas, val=0.01575, 1652s
+00:06:08 [planta_fuera_3] pares train=230,112 val=16,316 test=2,996
+00:12:08   fisica_estructura s0: 21 épocas, val=0.01568, 1591s
+00:12:08 [region_fuera_La_Guajira] pares train=231,315 val=18,332 test=749
+00:12:59   fisica_estructura s1: 24 épocas, val=0.01560, 1979s
+00:12:59 [region_fuera_La_Guajira] pares train=231,315 val=18,332 test=749
+00:17:03   xgb s0: 522s
+00:20:58   pocos datos 11 sin_fisica n=0 (0 d) s0 listo
+00:22:34   pocos datos 11 sin_fisica n=7 (7 d) s0 listo
+00:22:44   xgb s1: 585s
+00:23:33   transformer_fisica_estructura s0: 17 épocas, val=0.01575, 3264s
+00:24:23   xgb s0: 610s
+00:24:28   pocos datos 11 sin_fisica n=30 (30 d) s0 listo
+00:28:16   pocos datos 11 sin_fisica n=90 (90 d) s0 listo
+00:28:23   pocos datos 11 fisica_estructura n=0 (0 d) s0 listo
+00:29:58   pocos datos 11 fisica_estructura n=7 (7 d) s0 listo
+00:31:54   pocos datos 11 fisica_estructura n=30 (30 d) s0 listo
+00:34:09   fisica_estructura s1: 23 épocas, val=0.01568, 1787s
+00:35:52   pocos datos 11 fisica_estructura n=90 (90 d) s0 listo
+00:35:58   pocos datos 210 sin_fisica n=0 (0 d) s0 listo
+00:37:04   pocos datos 210 sin_fisica n=7 (7 d) s0 listo
+00:38:40   pocos datos 210 sin_fisica n=30 (18 d) s0 listo
+00:38:53   sin_fisica s0: 22 épocas, val=0.01625, 1310s
+00:40:10   pocos datos 210 sin_fisica n=90 (18 d) s0 listo
+00:40:17   pocos datos 210 fisica_estructura n=0 (0 d) s0 listo
+00:41:34   pocos datos 210 fisica_estructura n=7 (7 d) s0 listo
+00:43:00   xgb s2: 530s
+00:43:34   pocos datos 210 fisica_estructura n=30 (18 d) s0 listo
+00:45:12   pocos datos 210 fisica_estructura n=90 (18 d) s0 listo
+00:51:03   sin_fisica s0: 25 épocas, val=0.01625, 1601s
+00:52:12   sin_fisica s1: 25 épocas, val=0.01627, 1768s
+01:02:07   fisica_estructura s0: 25 épocas, val=0.01554, 1394s
+01:02:07 [planta_fuera_4] pares train=199,896 val=16,316 test=2,996
+01:09:56   xgb s0: 375s
+01:12:21   sin_fisica s2: 25 épocas, val=0.01630, 1761s
+01:18:27   fisica_entrada s0: 25 épocas, val=0.01572, 1643s
+01:23:53   fisica_entrada s1: 25 épocas, val=0.01589, 1901s
+01:34:03   sin_fisica s0: 24 épocas, val=0.01634, 1447s
+01:42:24   fisica_entrada s2: 25 épocas, val=0.01585, 1804s
+01:46:14   fisica_estructura s0: 25 épocas, val=0.01568, 1667s
+01:47:47   pocos datos 19 sin_fisica n=0 (0 d) s0 listo
+01:48:53   pocos datos 19 sin_fisica n=7 (7 d) s0 listo
+01:50:37   pocos datos 19 sin_fisica n=30 (30 d) s0 listo
+01:51:06   fisica_estructura s0: 19 épocas, val=0.01593, 1023s
+01:51:22   fisica_estructura s1: 21 épocas, val=0.01568, 1649s
+01:53:16   pocos datos 19 sin_fisica n=90 (90 d) s0 listo
+01:53:20   pocos datos 19 fisica_estructura n=0 (0 d) s0 listo
+01:54:08   pocos datos 19 fisica_estructura n=7 (7 d) s0 listo
+01:55:19   pocos datos 19 fisica_estructura n=30 (30 d) s0 listo
+01:57:43   pocos datos 19 fisica_estructura n=90 (90 d) s0 listo
+02:10:25   fisica_estructura s2: 25 épocas, val=0.01569, 1681s
