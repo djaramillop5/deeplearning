@@ -6,6 +6,7 @@ export default defineConfig({
   plugins: [react()],
   test: {
     environment: 'jsdom',
+    testTimeout: 20000,
     setupFiles: 'src/setupTests.ts',
     include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts'],
   },

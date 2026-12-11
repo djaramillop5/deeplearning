@@ -23,7 +23,7 @@ def r(v):
 
 def test_escalera(d):
     esperado = {
-        "Persistencia": (20.5, 21.4), "Climatología": (17.0, 17.7), "Proyecto principal": (15.7, 14.4),
+        "Persistencia": (20.5, 21.4), "Climatología": (17.0, 17.7), "Modelo anterior": (15.7, 14.4),
         "Historia + física": (15.7, 14.4), "+ clima": (14.5, 13.6), "+ satélite": (14.3, 13.5),
         "+ grafos": (14.3, 13.2), "Modelo final": (13.8, 12.9),
     }
@@ -42,7 +42,7 @@ def test_escalas(d):
 def test_cobertura(d):
     c = d["cobertura"]
     assert round(c["antes"] * 100) == 74 and round(c["despues"] * 100) == 79
-    assert round(c["sin_fisica"] * 100) == 69
+    assert round(c["sin_fisica"] * 100) == 69 and round(c["con_fisica"] * 100) == 75
 
 
 def test_controles(d):

@@ -63,21 +63,22 @@ export function QueHabia() {
     <Seccion
       id="punto-de-partida"
       ceja="El punto de partida"
-      titulo="Dos trabajos del grupo, cada uno con una parte de la solución"
+      titulo="Lo que había antes, y por qué no bastaba"
+      intro="Antes de este proyecto había dos intentos previos. Cada uno dejó algo útil, pero ninguno pronosticaba bien una planta nueva."
     >
       <div className="rejilla dos">
         <article className="tarjeta borde-ambar">
-          <p className="etiqueta">Proyecto principal</p>
+          <p className="etiqueta">Modelo anterior</p>
           <h3>29 minigranjas de Solé</h3>
           <ul className="lista">
-            <li>Datos de los medidores de 29 minigranjas.</li>
-            <li>Una red LSTM con la física dentro de su estructura: un método sólido.</li>
+            <li>Datos de los medidores de 29 minigranjas, sin clima.</li>
+            <li>Una red LSTM con la física dentro de su estructura.</li>
             <li>Error del día siguiente: <strong>15,7 %</strong>, pero el modelo ya conocía cada planta.</li>
-            <li className="limite">Límite: con solo 29 plantas, una planta nueva quedaba peor (15,9 %).</li>
+            <li className="limite">Límite: solo aprendía de esas 29 plantas. Con una planta nueva, el error subía a 15,9 %.</li>
           </ul>
         </article>
         <article className="tarjeta borde-azul">
-          <p className="etiqueta">Trabajo de Cristian</p>
+          <p className="etiqueta">Primer trabajo con XM, de Cristian</p>
           <h3>Datos públicos de XM</h3>
           <ul className="lista">
             <li>168 plantas solares de todo el país.</li>
@@ -86,10 +87,16 @@ export function QueHabia() {
           </ul>
         </article>
       </div>
-      <p className="idea">
-        <strong>La idea:</strong> unir el método del primero con la escala del segundo. Si un modelo aprende de cientos de
-        plantas, debería poder pronosticar una que nunca vio.
-      </p>
+      <div className="idea">
+        <p><strong>Lo que construimos en este proyecto</strong></p>
+        <ul className="lista">
+          <li>Un solo modelo, entrenado con 239 plantas de todo el país, que pronostica plantas que nunca vio.</li>
+          <li>El techo físico de una planta nueva sale de su diseño PVsyst, sin necesitar su historia.</li>
+          <li>Tres fuentes nuevas: el clima de la víspera, el satélite y las plantas vecinas, con una red de grafos.</li>
+          <li>Una evaluación sin trampa y un rango P10–P90 recalibrado para que acierte cerca del 80 %.</li>
+          <li>Un segundo modelo para la energía del mes.</li>
+        </ul>
+      </div>
     </Seccion>
   )
 }

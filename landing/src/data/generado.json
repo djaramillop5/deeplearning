@@ -11,7 +11,7 @@
    "intradia": 17.731740877885358
   },
   {
-   "modelo": "Proyecto principal",
+   "modelo": "Modelo anterior",
    "dia": 15.68781954949845,
    "intradia": 14.427276410376546
   },
@@ -44,7 +44,8 @@
  "cobertura": {
   "antes": 0.7434185606060606,
   "despues": 0.7883996212121213,
-  "sin_fisica": 0.688967803030303
+  "sin_fisica": 0.688967803030303,
+  "con_fisica": 0.7464488636363636
  },
  "controles": [
   {

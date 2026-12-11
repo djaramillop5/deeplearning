@@ -5,7 +5,7 @@ import { COLOR, TooltipPct, ejeTexto } from './Tooltip'
 
 function color(modelo: string) {
   if (modelo === 'Modelo final') return COLOR.final
-  if (modelo === 'Proyecto principal') return COLOR.principal
+  if (modelo === 'Modelo anterior') return COLOR.principal
   return COLOR.referencia
 }
 

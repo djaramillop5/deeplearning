@@ -31,9 +31,9 @@ describe('App', () => {
     expect(within(pasos).getAllByRole('listitem', { name: /^Paso \d+/ })).toHaveLength(11)
   })
 
-  it('reconoce el trabajo de Cristian', () => {
+  it('reconoce el primer trabajo con XM, de Cristian', () => {
     render(<App />)
-    expect(screen.getAllByText(/trabajo de Cristian/i).length).toBeGreaterThan(0)
+    expect(screen.getAllByText(/de Cristian/i).length).toBeGreaterThan(0)
   })
 
   it('no nombra plataformas internas ni minigranjas', () => {

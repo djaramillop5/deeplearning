@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { datos } from '../data/datos'
 import { curso, grupo, integrantes, titulo } from '../data/proyecto'
 import { pct } from '../lib/formato'
@@ -51,7 +52,7 @@ function SemanaFirma() {
 
 export function Portada() {
   const final = datos.escalera.find((f) => f.modelo === 'Modelo final')!
-  const principal = datos.escalera.find((f) => f.modelo === 'Proyecto principal')!
+  const principal = datos.escalera.find((f) => f.modelo === 'Modelo anterior')!
   return (
     <section id="inicio" className="portada oscuro">
       <div className="contenedor portada-rejilla">
@@ -75,7 +76,7 @@ export function Portada() {
           </div>
           <p className="autores">
             {grupo}
-            {integrantes.length > 0 && <> · {integrantes.join(' · ')}</>}
+            {integrantes.map((n) => <Fragment key={n}>{' · '}<span className="nombre">{n}</span></Fragment>)}
           </p>
         </div>
         <SemanaFirma />

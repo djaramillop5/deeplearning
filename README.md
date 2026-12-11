@@ -2,6 +2,10 @@
 
 Proyecto final de **Deep Learning · Universidad Nacional de Colombia · 2026-2 · Grupo 14**.
 
+**Integrantes:** Maria del Pilar Mira · Brahian Serna · Daniel Jaramillo · Mariana Osorio Mejía · Cristian Josue Espinal Maya
+
+**Página del proyecto:** https://deeplearningproject-vert.vercel.app
+
 Un solo modelo de deep learning, entrenado con 239 plantas solares de Colombia (datos públicos de XM),
 pronostica hora a hora la energía de 32 minigranjas de Solé que **nunca vio**, usando solo su diseño
 (PVsyst) y su ubicación. Error del día siguiente: **13,8 %** de la potencia AC por hora de sol, frente a

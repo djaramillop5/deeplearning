@@ -7804,8 +7804,9 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h1 id="Un-pron%C3%B3stico-para-todas-las-plantas">Un pronóstico para todas las plantas<a class="anchor-link" href="#Un-pron%C3%B3stico-para-todas-las-plantas">¶</a></h1><p><strong>Pronóstico probabilístico de generación solar con física, clima, satélite y red de grafos, evaluado en plantas que el modelo nunca vio</strong></p>
 <p>Proyecto final · Deep Learning 2026-2 · Universidad Nacional de Colombia · Grupo 14</p>
+<p><strong>Integrantes:</strong> Maria del Pilar Mira · Brahian Serna · Daniel Jaramillo · Mariana Osorio Mejía · Cristian Josue Espinal Maya</p>
 <hr/>
-<p><strong>Resumen.</strong> Un solo modelo de deep learning, entrenado con 239 plantas solares de todo el país (datos públicos de XM), pronostica la energía horaria de 32 minigranjas de Solé que <strong>nunca vio</strong>, usando solo su diseño (PVsyst) y su ubicación. Su error del día siguiente es de <strong>13,8 %</strong> de la potencia AC por hora de sol, frente a 15,7 % de un modelo que ya conocía cada planta. Para el portafolio el error es de <strong>3,6 %</strong> por hora (convención de 24 horas). Un modelo complementario pronostica la <strong>energía del mes</strong> con 5,6 % de error por planta y 2,3 % para el portafolio.</p>
+<p><strong>Resumen.</strong> Un solo modelo de deep learning, entrenado con 239 plantas solares de todo el país (datos públicos de XM), pronostica la energía horaria de 32 minigranjas de Solé que <strong>nunca vio</strong>, usando solo su diseño (PVsyst) y su ubicación. Su error del día siguiente es de <strong>13,8 %</strong> de la potencia AC por hora de sol, frente a 15,7 % de un modelo que ya conocía cada planta. Para el portafolio el error es de <strong>3,5 %</strong> por hora (convención de 24 horas). Un modelo complementario pronostica la <strong>energía del mes</strong> con 5,6 % de error por planta y 2,3 % para el portafolio.</p>
 <p><strong>Contenido</strong></p>
 <ol>
 <li>Problema, objetivo y preguntas</li>
@@ -7865,12 +7866,12 @@ a.anchor-link {
 <li>¿Qué aporta cada pieza: física, clima de la víspera, satélite y plantas vecinas? ¿Hace falta deep learning o basta XGBoost?</li>
 <li>¿El rango P10–P90 es confiable fuera de lo visto al entrenar?</li>
 </ol>
-<p>El proyecto une dos trabajos del grupo:</p>
+<p><strong>Punto de partida.</strong> Antes de este proyecto había dos intentos previos del grupo, y ninguno pronosticaba bien una planta nueva:</p>
 <ul>
-<li>el de las 29 minigranjas de Solé, con física en la estructura de la red;</li>
-<li>el de datos públicos de XM, con 168 plantas y clima.</li>
+<li>un modelo anterior con 29 minigranjas de Solé, física en la estructura de la red y sin clima, que solo aprendía de esas plantas;</li>
+<li>un primer trabajo con datos públicos de XM (168 plantas y clima), con una fuga de información en la escala de cada planta y una planta descartada por error.</li>
 </ul>
-<p>Al unirlos se corrigieron dos problemas del segundo trabajo: una fuga de información en la escala de cada planta y una planta descartada por error.</p>
+<p><strong>Lo que construye este proyecto:</strong> un solo modelo, entrenado con 239 plantas de todo el país, que pronostica plantas que nunca vio a partir de su diseño PVsyst. Le agrega el clima de la víspera, el satélite y las plantas vecinas; corrige la fuga; recalibra el rango P10–P90, y suma un modelo para la energía del mes.</p>
 </div>
 </div>
 </div>
@@ -9051,7 +9052,7 @@ Entradas: [(None, 48, 10), (None, 24, 28), (None, 8, 12, 4), (None, 8, 3), (None
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="6.-Resultados">6. Resultados<a class="anchor-link" href="#6.-Resultados">¶</a></h2><h3 id="6.1-Punto-de-partida:-el-proyecto-principal-(29-minigranjas,-sin-clima)">6.1 Punto de partida: el proyecto principal (29 minigranjas, sin clima)<a class="anchor-link" href="#6.1-Punto-de-partida:-el-proyecto-principal-(29-minigranjas,-sin-clima)">¶</a></h3><p>El primer trabajo usó solo las 29 minigranjas de Solé, sin clima:</p>
+<h2 id="6.-Resultados">6. Resultados<a class="anchor-link" href="#6.-Resultados">¶</a></h2><h3 id="6.1-Punto-de-partida:-el-modelo-anterior-(29-minigranjas,-sin-clima)">6.1 Punto de partida: el modelo anterior (29 minigranjas, sin clima)<a class="anchor-link" href="#6.1-Punto-de-partida:-el-modelo-anterior-(29-minigranjas,-sin-clima)">¶</a></h3><p>El modelo anterior usó solo las 29 minigranjas de Solé, sin clima:</p>
 <ul>
 <li>la física en la estructura de la red mejoró la generalización a plantas nuevas;</li>
 <li>la física fue decisiva con pocos datos;</li>
@@ -9204,7 +9205,7 @@ Entradas: [(None, 48, 10), (None, 24, 28), (None, 8, 12, 4), (None, 8, 3), (None
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.2-Cu%C3%A1nto-aporta-cada-pieza-(29-minigranjas-que-el-modelo-nunca-vio)">6.2 Cuánto aporta cada pieza (29 minigranjas que el modelo nunca vio)<a class="anchor-link" href="#6.2-Cu%C3%A1nto-aporta-cada-pieza-(29-minigranjas-que-el-modelo-nunca-vio)">¶</a></h3><p>Se compara en las <strong>mismas horas</strong> con las predicciones del proyecto principal. Por eso esta tabla usa 29 plantas, que son las que tiene el proyecto principal. Las predicciones del proyecto principal se pasaron de kWp a kWac con el diseño de cada planta. Error en % de la potencia <strong>AC</strong>.</p>
+<h3 id="6.2-Cu%C3%A1nto-aporta-cada-pieza-(29-minigranjas-que-el-modelo-nunca-vio)">6.2 Cuánto aporta cada pieza (29 minigranjas que el modelo nunca vio)<a class="anchor-link" href="#6.2-Cu%C3%A1nto-aporta-cada-pieza-(29-minigranjas-que-el-modelo-nunca-vio)">¶</a></h3><p>Se compara en las <strong>mismas horas</strong> con las predicciones del modelo anterior. Por eso esta tabla usa 29 plantas, que son las que tiene el modelo anterior. Sus predicciones se pasaron de kWp a kWac con el diseño de cada planta. Error en % de la potencia <strong>AC</strong>.</p>
 </div>
 </div>
 </div>
@@ -9426,7 +9427,7 @@ Entradas: [(None, 48, 10), (None, 24, 28), (None, 8, 12, 4), (None, 8, 3), (None
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>Lo que muestra la tabla:</p>
 <ul>
-<li><strong>El modelo final</strong>, que nunca vio las minigranjas, baja el error del día siguiente de 15,7 % a 13,8 % frente al proyecto principal, que sí las conocía.</li>
+<li><strong>El modelo final</strong>, que nunca vio las minigranjas, baja el error del día siguiente de 15,7 % a 13,8 % frente al modelo anterior, que sí las conocía.</li>
 <li><strong>Entrenar también con las minigranjas</strong> de Solé (<code>xm_con_sole</code>) no mejora: también da 13,8 %.</li>
 <li><strong>Con las mismas variables, la LSTM le gana a XGBoost:</strong> 14,5 % frente a 15,0 %.</li>
 <li><strong>Sin física el error sube</strong> aun con clima: de 14,5 % a 14,8 %.</li>
@@ -10504,7 +10505,7 @@ Entradas: [(None, 48, 10), (None, 24, 28), (None, 8, 12, 4), (None, 8, 3), (None
 <li><strong>El rango P10–P90 se calibra al 79 %</strong> con recalibración adaptativa; la meta es 80 %.</li>
 <li><strong>El error depende de la escala y de la región.</strong><ul>
 <li>Por planta y hora: 13,8 % con solo horas de sol y 6,9 % en 24 horas.</li>
-<li>Portafolio: 3,6 % por hora en 24 horas.</li>
+<li>Portafolio: 3,5 % por hora en 24 horas.</li>
 <li>Energía del mes: 5,6 % por planta y 2,3 % el portafolio.</li>
 <li>El Caribe es lo más difícil; la región Andina y el Valle se pronostican mejor.</li>
 </ul>

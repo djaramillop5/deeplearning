@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { Seccion } from '../componentes/Seccion'
 import { conclusiones, curso, fuentes, futuro, grupo, integrantes, limites, titulo } from '../data/proyecto'
 
@@ -41,7 +42,7 @@ export function Pie() {
         <div>
           <p className="pie-titulo">{titulo}</p>
           <p>{curso}</p>
-          <p>{grupo}{integrantes.length > 0 && <> · {integrantes.join(' · ')}</>}</p>
+          <p>{grupo}{integrantes.map((n) => <Fragment key={n}>{' · '}<span className="nombre">{n}</span></Fragment>)}</p>
         </div>
         <div>
           <p className="etiqueta">Fuentes de datos y herramientas</p>

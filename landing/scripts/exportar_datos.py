@@ -37,7 +37,7 @@ DIA_MAPA = {"fecha": "2026-09-26", "dentro": 215, "total": 235}
 ESCALERA = [
     ("xm_sin_sole", "persistencia", "Persistencia"),
     ("xm_sin_sole", "climatologia", "Climatología"),
-    ("principal_temporal", "fisica_estructura", "Proyecto principal"),
+    ("principal_temporal", "fisica_estructura", "Modelo anterior"),
     ("xm_sin_sole", "fisica_estructura_e80", "Historia + física"),
     ("xm_sin_sole", "clima_estructura_e80", "+ clima"),
     ("xm_sin_sole", "sat_estructura_e80", "+ satélite"),
@@ -73,7 +73,8 @@ def escalera(s):
 def cobertura(s):
     return {"antes": una(s, "xm_sin_sole", FINAL, "dia_siguiente").cobertura_80,
             "despues": una(s, "xm_sin_sole", FINAL, "dia_siguiente", "conforme_adaptativa").cobertura_80,
-            "sin_fisica": una(s, "xm_sin_sole", "clima_sin_fisica_e80", "dia_siguiente").cobertura_80}
+            "sin_fisica": una(s, "xm_sin_sole", "clima_sin_fisica_e80", "dia_siguiente").cobertura_80,
+            "con_fisica": una(s, "xm_sin_sole", "clima_estructura_e80", "dia_siguiente").cobertura_80}
 
 
 def controles(s):

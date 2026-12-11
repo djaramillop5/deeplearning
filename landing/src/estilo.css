@@ -301,3 +301,4 @@ td:first-child { font-weight: 500; }
 .grafico table { font-size: 15px; }
 .grafico th, .grafico td { padding: 10px 10px; }
 .grafico th { white-space: normal; line-height: 1.25; }
+.nombre { white-space: nowrap; }

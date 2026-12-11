@@ -13,7 +13,7 @@ export interface PuntoSemana { t: string; p10: number; p50: number; p90: number;
 
 export interface Datos {
   escalera: FilaEscalera[]
-  cobertura: { antes: number; despues: number; sin_fisica: number }
+  cobertura: { antes: number; despues: number; sin_fisica: number; con_fisica: number }
   controles: FilaControl[]
   escalas: FilaEscala[]
   regiones: FilaRegion[]
