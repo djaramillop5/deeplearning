@@ -37,7 +37,15 @@ MAPA_ANONIMO=1 MAPA_SALIDA=figuras_publicas python -X utf8 mapa_xm.py
 # 2. Cifras e imágenes de la página, desde esta carpeta:
 python -X utf8 scripts/exportar_datos.py        # lee ../../Proyecto_Final/xm (o la ruta en PROYECTO_XM)
 python -X utf8 -m pytest scripts/test_exportar.py
+# 3. Visualizaciones de los pasos 3, 4, 6, 7 y 8 (informe PVsyst, techo, clima, satélite y grafo):
+python -X utf8 scripts/exportar_visuales.py     # además necesita h5py, requests y pypdfium2
 ```
+
+`exportar_visuales.py` usa una sola minigranja de ejemplo, la que indica `../../anonimato/planta_ejemplo.txt`
+(fuera del repositorio). Los informes PVsyst se leen de la ruta en `SIMULACIONES_PVSYST` y se recortan sin
+encabezado ni pie, que es donde aparecen el nombre del proyecto y la empresa; la página de sombras no se usa
+porque trae la foto aérea del terreno. Las imágenes del satélite se leen por partes del bucket público de NOAA
+(GOES-19) y se centran en la ubicación redondeada a 0,1°. Con `SIN_SATELITE=1` se reutilizan las ya descargadas.
 
 Los resultados crudos no están en este repositorio; solo los agregados que usa la página.
 

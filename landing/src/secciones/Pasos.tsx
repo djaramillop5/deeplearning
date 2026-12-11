@@ -1,5 +1,6 @@
 import { Seccion } from '../componentes/Seccion'
 import { pasos } from '../data/pasos'
+import { VISUALES } from '../graficos/Visuales'
 
 export function Pasos() {
   return (
@@ -8,7 +9,7 @@ export function Pasos() {
       tono="oscuro"
       ceja="Lo que hicimos"
       titulo="El proyecto en once pasos"
-      intro="Cada paso parte de lo que había, dice qué hicimos y qué obtuvimos. Los pasos 5 a 8 construyen el modelo pieza por pieza; cada pieza se agrega solo si baja el error."
+      intro="Cada paso parte de lo que había, dice qué hicimos y qué obtuvimos. Los pasos 5 a 8 construyen el modelo pieza por pieza; cada pieza se agrega solo si baja el error. Los pasos 3, 4, 6, 7 y 8 muestran los datos reales de una misma minigranja de Solé: su informe de diseño, su techo físico, el clima, el satélite y sus vecinas."
     >
       <ol className="pasos">
         {pasos.map((p) => (
@@ -32,6 +33,7 @@ export function Pasos() {
               <div className="obtuvimos"><p className="col-tit">Qué obtuvimos</p><p>{p.obtuvimos}</p></div>
             </div>
             {p.nota && <p className="paso-nota">{p.nota}</p>}
+            {VISUALES[p.n] && (() => { const Visual = VISUALES[p.n]; return <Visual /> })()}
           </li>
         ))}
       </ol>
